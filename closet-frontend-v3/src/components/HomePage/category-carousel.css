@@ -1,0 +1,68 @@
+/* Swiper Pagination Styles */
+.category-carousel .swiper-pagination-bullet {
+	background-color: #000000 !important;
+	opacity: 0.3 !important;
+	width: 8px !important;
+	height: 8px !important;
+}
+
+.category-carousel .swiper-pagination-bullet-active {
+	background-color: #000000 !important;
+	opacity: 1 !important;
+}
+
+/* Navigation Arrows - Hidden on Mobile */
+.category-carousel .swiper-button-prev,
+.category-carousel .swiper-button-next {
+	display: none !important;
+}
+
+/* Navigation Arrows - Visible on Desktop */
+@media (min-width: 768px) {
+	.category-carousel .swiper-button-prev,
+	.category-carousel .swiper-button-next {
+		display: flex !important;
+		width: 40px !important;
+		height: 40px !important;
+		background-color: #ffffff !important;
+		border: 1px solid #e5e7eb !important;
+		border-radius: 50% !important;
+		color: #000000 !important;
+		transition: all 0.2s ease !important;
+		top: 50% !important;
+		transform: translateY(-50%) !important;
+	}
+
+	.category-carousel .swiper-button-prev:hover,
+	.category-carousel .swiper-button-next:hover {
+		background-color: #000000 !important;
+		color: #ffffff !important;
+		border-color: #000000 !important;
+	}
+
+	.category-carousel .swiper-button-prev::after,
+	.category-carousel .swiper-button-next::after {
+		font-size: 16px !important;
+		font-weight: bold !important;
+	}
+
+	.category-carousel .swiper-button-prev {
+		left: 10px !important;
+	}
+
+	.category-carousel .swiper-button-next {
+		right: 10px !important;
+	}
+}
+
+/* Disabled State */
+.category-carousel .swiper-button-disabled {
+	opacity: 0.3 !important;
+	cursor: not-allowed !important;
+}
+
+.category-carousel .swiper-button-disabled:hover {
+	background-color: #ffffff !important;
+	color: #000000 !important;
+	border-color: #e5e7eb !important;
+}

@@ -1,0 +1,15 @@
+export { default as MangoTopBanner } from './navbar/MangoTopBanner';
+export { default as MangoHeader } from './navbar/MangoHeader';
+export { default as topBannerContainerModel } from './navbar/MangoTopBanner/mangoTopBannerContainer.model';
+export { default as headerDataModel } from './navbar/MangoHeader/headerDataModel';
+export { default as MangoFooter } from './footer/MangoFooter';
+export { default as mangoFooterDataModel } from './footer/MangoFooter/mangoFooterDataModel';
+export { default as footerData } from './footer/MangoFooter/footerData';
+export { default as MangoBottomFooter } from './footer/MangoBottomFooter';
+export { default as mangoBottomFooterDataModel } from './footer/MangoBottomFooter/mangoBottomFooterDataModel';
+export { default as bottomFooterData } from './footer/MangoBottomFooter/bottomFooterData';
+export { default as MangoSocialContact } from './contact/MangoSocialContact';
+export { default as socialContactDataModel } from './contact/MangoSocialContact/mangoSocialContactDataModel';
+export { default as MangoContact } from './contact/MangoContact';
+export { default as mangoContactDataModel } from './contact/MangoContact/mangoContactDataModel';
+export { default as CustomInput } from './contact/MangoContact/CustomInput';

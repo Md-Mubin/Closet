@@ -1,0 +1,11 @@
+import { FormLayout } from '@/components/library';
+
+export const formFields: FormLayout = [
+	{
+		sectionTitle: 'Size Details',
+		fields: ['name', 'showInFilters'],
+	},
+];
+
+export const tableFields = ['name', 'showInFilters'];
+export const fields = ['name', 'showInFilters'];
